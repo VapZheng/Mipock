@@ -1,0 +1,39 @@
+.home-layout, .setup-layout, .help-layout {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1.4fr 1fr;
+}
+@media (max-width: 960px) {
+  .home-layout, .setup-layout, .help-layout { grid-template-columns: 1fr; }
+}
+.hero-title {
+  font-family: var(--display);
+  font-size: 42px;
+  color: var(--gold-light);
+  margin: 12px 0;
+}
+.hero-sub { color: var(--muted); margin-bottom: 20px; }
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.stat-card {
+  background: rgba(0,0,0,0.25);
+  border: 1px solid rgba(212,175,55,0.12);
+  border-radius: 12px;
+  padding: 12px;
+}
+.stat-card span { display: block; color: var(--muted); font-size: 12px; }
+.stat-card strong { color: var(--gold-light); font-size: 22px; }
+.setup-form { display: grid; gap: 12px; }
+.setup-form label { display: grid; gap: 6px; color: var(--muted); font-size: 13px; }
+.setup-form input, .setup-form select {
+  background: rgba(0,0,0,0.35);
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.help-section + .help-section { margin-top: 14px; }
+.help-section h3 { color: var(--gold-light); font-family: var(--display); margin-bottom: 6px; }
+.help-section p, .help-section li { color: var(--muted); line-height: 1.6; }

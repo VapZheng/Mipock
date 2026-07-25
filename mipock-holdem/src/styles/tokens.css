@@ -1,0 +1,38 @@
+:root {
+  --bg: #07090d;
+  --bg2: #12161f;
+  --panel: rgba(16, 20, 28, 0.82);
+  --panel-border: rgba(212, 175, 55, 0.28);
+  --gold: #d4af37;
+  --gold-light: #f3e0a0;
+  --gold-dim: #8a7340;
+  --felt: #0f3d32;
+  --felt-deep: #0a2a22;
+  --felt-edge: #1a5c4a;
+  --red: #c23b2e;
+  --text: #efe8d8;
+  --muted: #8b8794;
+  --green: #3dcf9a;
+  --danger: #f07178;
+  --card-w: 74px;
+  --card-h: 104px;
+  --radius: 16px;
+  --font: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --display: "Noto Serif SC", "Songti SC", serif;
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  --header-h: 56px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+button, input, select {
+  font: inherit;
+  color: inherit;
+}
